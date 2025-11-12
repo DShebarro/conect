@@ -1,0 +1,40 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+}
+header {
+  background: #4579e2;
+  color: white;
+  padding: 2em 0;
+  text-align: center;
+}
+form {
+  margin: 2em 0;
+}
+input[type="text"] {
+  padding: 0.5em;
+  width: 300px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+button {
+  padding: 0.5em 1em;
+  border: none;
+  border-radius: 4px;
+  background: #2d5be3;
+  color: white;
+}
+#results {
+  margin: 2em auto;
+  width: 80%;
+  background: white;
+  border-radius: 8px;
+  min-height: 50px;
+  padding: 1em;
+}
+footer {
+  padding: 1em;
+  text-align: center;
+  color: #888;
+}
